@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f3efe4" />
+  <title>Enriqueça o projeto — Mapa Cultura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="contribua.js" defer></script>
+<script src="image-fallback.js" defer></script></head>
+<body class="subpage-body">
+  <header class="masthead"><a class="wordmark" href="index.html#top" aria-label="Mapa Cultura início"><span class="wordmark-icon">M<span>·</span></span><span>MAPA<br /><b>CULTURA</b></span></a><div class="place-context"><span class="context-dot"></span> TEÓFILO OTONI <span class="context-slash">/</span> VALE DO MUCURI</div><nav class="main-nav" aria-label="Navegação principal"><a href="explorar.html">Explorar</a><a href="historias.html">Histórias</a><a href="roteiros.html">Roteiros</a><a href="agenda.html">Agenda</a><a href="contribua.html">Contribua</a><a href="admin.html">Admin</a></nav><a class="search-open subpage-home" href="index.html#top">Início ↗</a></header>
+  <main class="subpage-main contribute-page">
+    <section class="subpage-hero contribute-hero"><p class="eyebrow">UM MAPA FEITO EM CONJUNTO</p><h1>Enriqueça<br /><em>o projeto.</em></h1><p>Você conhece uma loja antiga, um lugar especial, uma história de família ou um evento que merece ser lembrado? Ajude a ampliar este mapa.</p><div class="contribute-promise"><span>01 · VOCÊ SUGERE</span><span>02 · A EQUIPE CONFERE</span><span>03 · A CIDADE APARECE</span></div></section>
+    <section class="contribute-content"><div class="contribute-aside"><p class="eyebrow">MEMÓRIA TAMBÉM É PARTICIPAÇÃO</p><h2>Uma lembrança pode abrir <em>um caminho.</em></h2><p>Envie uma sugestão de lugar, comércio, experiência, evento, fotografia, vídeo ou correção. Conte o que torna o local importante e como confirmar a informação.</p><div class="contribute-guidelines"><b>ANTES DE ENVIAR</b><ul><li>Use fotos e vídeos próprios ou que você tenha autorização para compartilhar.</li><li>Não inclua dados pessoais de outras pessoas sem consentimento.</li><li>Indique fonte, autoria e data quando souber.</li><li>As sugestões passam por revisão antes de aparecer no guia.</li></ul></div><a href="index.html#lugares" class="editorial-link">Voltar ao atlas de lugares ↗</a></div>
+      <form id="contribution-form" class="contribution-form">
+        <p class="eyebrow">FORMULÁRIO DE CONTRIBUIÇÃO</p><h2>O que você quer <em>acrescentar?</em></h2>
+        <label>Tipo de contribuição<select name="kind" required><option value="">Escolha uma opção</option><option>Lugar ou comércio</option><option>História ou memória local</option><option>Evento ou atividade</option><option>Foto ou vídeo</option><option>Correção de informação</option></select></label>
+        <label>Nome da sugestão<input name="title" required maxlength="120" placeholder="Ex.: Cine Palácio, loja de pedras, festa de bairro…" /></label>
+        <label>Conte o que devemos saber<textarea name="description" required rows="5" maxlength="1200" placeholder="Onde fica? Por que é importante? Como você conhece este lugar? Inclua fontes se tiver."></textarea></label>
+        <div class="contribution-two"><label>Seu nome <small>(opcional)</small><input name="author" maxlength="80" placeholder="Como podemos creditar você?" /></label><label>Contato para retorno <small>(opcional)</small><input name="contact" maxlength="120" placeholder="E-mail ou telefone" /></label></div>
+        <label>Link de referência <small>(opcional)</small><input name="source" type="url" placeholder="https://…" /></label>
+        <label class="upload-label">Fotos ou vídeos <small>(opcional, até 3 arquivos neste protótipo)</small><input id="contribution-files" name="media" type="file" accept="image/*,video/*" multiple /><span class="upload-hint">Selecione até 3 arquivos de imagem ou vídeo para pré-visualizar nesta tela.</span></label>
+        <div id="media-preview" class="media-preview" aria-live="polite"></div>
+        <label class="consent-check"><input type="checkbox" name="permission" required /><span>Confirmo que tenho autorização para compartilhar o texto e os arquivos selecionados para avaliação deste projeto acadêmico.</span></label>
+        <button class="button button-dark" type="submit">Guardar sugestão neste aparelho <span>↗</span></button>
+        <p class="form-notice" role="note">Protótipo sem servidor: ao enviar, o texto fica salvo apenas neste navegador. Os arquivos são apenas pré-visualizados e não são enviados nem publicados. A equipe do projeto ainda precisa configurar um canal seguro de recebimento.</p>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="wordmark footer-mark" href="index.html#top"><span class="wordmark-icon">M<span>·</span></span><span>MAPA<br /><b>CULTURA</b></span></a><p>Projeto acadêmico em construção<br />Unidade Extracurricular · Teófilo Otoni, MG</p><div class="footer-links"><a href="index.html#roteiro">Montar passeio ↗</a><a href="agenda.html">Agenda cultural ↗</a><a href="index.html#top">Voltar ao início ↑</a></div><small>Contribuições precisam de revisão e autorização de uso antes da publicação.</small></footer>
+</body>
+</html>
